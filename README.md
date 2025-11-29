@@ -17,6 +17,12 @@ A simple **Command-Line Interface (CLI) To-Do List** application built in **Java
 
 ### Prerequisites
 - Java JDK installed (version 8 or higher)
+
+## Screenshots
+<img width="898" height="1054" alt="Screenshot 2025-11-29 171232" src="https://github.com/user-attachments/assets/2d3e7916-4eb4-4ee0-a57a-dfee6c82727f" />
+<img width="615" height="1027" alt="Screenshot 2025-11-29 171251" src="https://github.com/user-attachments/assets/9faccb8a-e931-4d47-bffa-ebce1a46202d" />
+
+
 - Terminal / Command Prompt
 
 ### How to Run
